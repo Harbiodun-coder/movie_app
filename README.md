@@ -1,50 +1,106 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+---
 
-## Get started
+# 🎬 Movie App (React Native + TypeScript)
 
-1. Install dependencies
+This is a **simple movie application** I am building while learning **mobile development with React Native**.
+The project is built using **Expo** and **TypeScript** to improve type safety and scalability.
 
-   ```bash
-   npm install
-   ```
+The goal of this project is to practice building **real mobile applications** and integrating a backend using **Appwrite**.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+# 🚀 Tech Stack
 
-In the output, you'll find options to open the app in a
+This project uses:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* **React Native**
+* **TypeScript**
+* **Expo**
+* **Appwrite**
+* NativeWind (Tailwind CSS for React Native)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+# 📱 Features (Planned)
 
-When you're ready, run:
+* Browse movies
+* View movie details
+* Search for movies
+* Save favorite movies
+* Backend integration with Appwrite
+
+---
+
+# 🛠️ Installation
+
+Clone the repository:
 
 ```bash
-npm run reset-project
+git clone https://github.com/harbiodun-coder/movie_app.git
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Navigate to the project directory:
 
-## Learn more
+```bash
+cd movie-app
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Install dependencies:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm install
+```
 
-## Join the community
+Start the development server:
 
-Join our community of developers creating universal apps.
+```bash
+npx expo start
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Then open the app using:
+
+* Android Emulator
+* iOS Simulator
+* **Expo Go**
+
+---
+
+# 📂 Project Structure
+
+```
+movie-app
+│
+├── app
+│   ├── index.tsx
+│   ├── components
+│   └── screens
+│
+├── assets
+├── package.json
+└── README.md
+```
+
+---
+
+# 🎯 Learning Goals
+
+This project helps me practice:
+
+* React Native fundamentals
+* TypeScript in mobile development
+* API integration
+* Backend integration with Appwrite
+* Mobile UI development
+
+---
+
+# 👨‍💻 Author
+
+**Matthew**
+
+---
+
+⭐ This project is part of my **journey to becoming a full-stack software engineer**.
+
+---
